@@ -1,10 +1,9 @@
-# Deloitte Smart City Dispatch Matrix 🟢
+# Smart City Dispatch Matrix 🟢
 
 ![Java](https://img.shields.io/badge/Java-11%2B-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Javalin](https://img.shields.io/badge/Javalin-Framework-D22128?style=for-the-badge)
 ![Architecture](https://img.shields.io/badge/Architecture-Event--Driven-86BC25?style=for-the-badge)
 
-**Candidate:** [Vanshit Gupta] | **Track:** Java & API Development | **Contact:** [Vanshitgupta9717@gmail.com]
 
 ## ⚡ The Product
 A production-ready Backend API and SaaS Command Center Dashboard designed for large-scale municipal dispatch. Instead of a basic CRUD application, this project simulates a live, event-driven environment featuring an **autonomous geo-routing algorithm**, multi-agent deployment, granular SLA lifecycle tracking, and live telemetry data.
